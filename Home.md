@@ -1,1 +1,3 @@
-Welcome to the threat-dragon wiki!
+Threat dragon documentaion
+
+* [FAQs](https://github.com/OWASP/threat-dragon/wiki/FAQs#threat-dragon-faqs)
