@@ -1,5 +1,10 @@
 ## Threat dragon FAQs
 
+* [Why do the earlier releases come from Mike Goodwin's repo, not the OWASP repo?](FAQs#why-do-the-earlier-releases-come-from-mike-goodwins-repo-not-the-owasp-repo)
+* Why do I get 'developer can not be verified' errors after installing on MacOS?
+* Can I run Threat Dragon from a command line?
+* Is there a command line interface for Threat Dragon?
+
 ###  Why do the earlier releases come from Mike Goodwin's repo, not the OWASP repo?
 For more than 4 years Mike hosted Threat Dragon on his github area, and in mid-2020 he felt that the time was right for it to migrate to the OWASP organisation github space. This was done through June and July 2020 and with version 1.3 (released September 2020) the migration is almost complete. The demo page is still sourced from Mike's github area, which gives continuity to the origins of Threat Dragon.
 
