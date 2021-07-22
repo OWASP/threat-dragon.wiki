@@ -22,7 +22,8 @@ The .exe installer for Windows can be downloaded from the [releases folder](http
 For the latest versions of code between releases, npm can be used to install and run Threat Dragon locally:
 
 ```
-git clone https://github.com/owasp/threat-dragon-desktop
+git clone https://github.com/owasp/threat-dragon
+cd threat-dragon/td.desktop
 npm install
 ```
 
