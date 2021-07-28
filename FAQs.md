@@ -10,9 +10,22 @@
 ###  Why do the earlier releases come from Mike Goodwin's repo, not the OWASP repo?
 For more than 4 years Mike hosted Threat Dragon on his github area, and in mid-2020 he felt that the time was right for it to migrate to the OWASP organisation github space. This was done through June and July 2020 and with version 1.3 (released September 2020) the migration is almost complete. The demo page is still sourced from Mike's github area, which gives continuity to the origins of Threat Dragon.
 
+### Why do I get 'Apple cannot check it for malicious software' errors after installing on MacOS?
+From version 1.4.0 onwards the MacOS images are code signed, but they are not notarised.
+We are working on this but until it happens you will probably get a pop-up dialog box declaring
+_'“OWASP-Threat-Dragon” can’t be opened because Apple cannot check it for malicious software'_
+
+To resolve this (and you only need to do this once):
+
+1. On the error pop-up dialog box click on 'Show in Finder'
+1. From Finder, right click on 'OWASP-Threat-Dragon' and select 'Open'
+1. A pop-up dialog will display, select 'Open' and Threat  Dragon will run
+1. this needs to be done just once, on the first run, and then MacOS remembers the decision
+
 ### Why do I get 'developer can not be verified' errors after installing on MacOS?
-The Threat Dragon .dmg files are not code signed, so when running for the first time an error message will probably be shown in a pop-up
-window. This is along the lines of _'OWASP Threat Dragon cannot be opened because the developer cannot be verified'_
+The Threat Dragon .dmg files are not code signed, so when running for the first time
+an error message will probably be shown in a pop-up window. This is along the lines of
+_'OWASP Threat Dragon cannot be opened because the developer cannot be verified'_
 or _'“OWASP ZAP” cannot be opened because the developer cannot be verified, macOS cannot verify that this app is free from malware'_.
 
 To resolve this:
