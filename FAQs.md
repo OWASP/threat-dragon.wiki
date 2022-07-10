@@ -44,7 +44,7 @@ Threat Dragon is now saved as an exception to your security settings, and you ca
 ### Why do I get 'Permissions failure opening Mac desktop app' when installing from the zip file?
 If you download and unpack the MacOS zip file from the downloads area, you may get the message "You do not have permission to open the application" when opening the unzipped application.
 
-Your MacOS has a security policy that does not allow the zip archive to run directly, which is the case for the majority (but not all) MacOS these days. Try the .dmg installer from the [Threat Dragon release area](https://github.com/OWASP/threat-dragon/releases/). This then should install directly without need for any security exception.
+Your MacOS has a security policy that does not allow the zip archive to run directly, which is the case for the majority (but not all) MacOS these days. Try the .dmg installer from the [Threat Dragon release area](https://github.com/OWASP/threat-dragon/releases/). This then should install directly without any need for a security exception.
 
 ### Can I run Threat Dragon Desktop from a command line?
 With the desktop version of Threat Dragon installed, and if the executable is in the environment path, then it can be run from the command line.
