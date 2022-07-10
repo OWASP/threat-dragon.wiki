@@ -3,6 +3,7 @@
 * [Why do the earlier releases come from Mike Goodwin's repo, not the OWASP repo?](FAQs#why-do-the-earlier-releases-come-from-mike-goodwins-repo-not-the-owasp-repo)
 * [Why do I get 'Apple cannot check it for malicious software' errors after installing on MacOS?](FAQs#why-do-i-get-developer-can-not-be-verified-errors-after-installing-on-macos)
 * [Why do I get 'developer can not be verified' errors after installing on MacOS?](FAQs#why-do-i-get-developer-can-not-be-verified-errors-after-installing-on-macos)
+* [Why do I get 'Permissions failure opening Mac desktop app' when installing from the zip file?](FAQs#why-do-i-get-permissions-failure-opening-mac-desktop-app-when-installing-from-the-zip-file)
 * [Can I run Threat Dragon from a command line?](FAQs#can-i-run-threat-dragon-desktop-from-a-command-line)
 * [Is there a command line interface for Threat Dragon?](FAQs#is-there-a-command-line-interface-for-threat-dragon-desktop)
 * [What browsers can be used for Threat Dragon](FAQs#what-browsers-can-be-used-for-threat-dragon)
@@ -39,6 +40,11 @@ To resolve this:
 1. this only has to be done once, after this Threat Dragon can be run as normal
 
 Threat Dragon is now saved as an exception to your security settings, and you can run it in the future by double-clicking it just as you can any registered app.
+
+### Why do I get 'Permissions failure opening Mac desktop app' when installing from the zip file?
+If you download and unpack the MacOS zip file from the downloads area, you may get the message "You do not have permission to open the application" when opening the unzipped application.
+
+Your MacOS has a security policy that does not allow the zip archive to run directly, which is the case for the majority (but not all) MacOS these days. Try the .dmg installer from the [Threat Dragon release area](https://github.com/OWASP/threat-dragon/releases/). This then should install directly without need for any security exception.
 
 ### Can I run Threat Dragon Desktop from a command line?
 With the desktop version of Threat Dragon installed, and if the executable is in the environment path, then it can be run from the command line.
