@@ -18,6 +18,17 @@ to resolve this.
 ### Windows installer
 The .exe installer for Windows can be downloaded from the [releases folder](https://github.com/OWASP/threat-dragon/releases/).
 
+Windows will warn you that this is an application downloaded from the internet and ask you if you want to keep it.
+We assume that you trust the github download site, so agree to keep the file and the installer will then download.
+Run the installer either from the file icon in your download area or from a command line:
+
+```
+.\OWASP-Threat-Dragon-Setup-1.6.1.exe /S /D=C:\Test
+```
+
+Uninstall using a similar command: `'C:\tmp\Uninstall OWASP-Threat-Dragon.exe'`.
+Note the single quotes because there is a space in the uninstall command name.
+
 ### Command line using npm
 For the latest versions of code between releases, npm can be used to install and run Threat Dragon locally:
 
