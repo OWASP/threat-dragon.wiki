@@ -1,6 +1,7 @@
 ## Threat dragon FAQs
 
 * [Failures when installing from source code](FAQs#failures-when-installing-from-source-code)
+* [Failure when printing a report](FAQs#failure-when-printing-a-report)
 * [Why do the earlier releases come from Mike Goodwin's repo, not the OWASP repo?](FAQs#why-do-the-earlier-releases-come-from-mike-goodwins-repo-not-the-owasp-repo)
 * [Why do I get 'Apple cannot check it for malicious software' errors after installing on MacOS?](FAQs#why-do-i-get-developer-can-not-be-verified-errors-after-installing-on-macos)
 * [Why do I get 'developer can not be verified' errors after installing on MacOS?](FAQs#why-do-i-get-developer-can-not-be-verified-errors-after-installing-on-macos)
@@ -15,6 +16,12 @@ The Threat Dragon source code can be downloaded from github, and installed using
 If you are running off main branch then it really should install cleanly,
 so if you get errors along the lines of `Running postinstall script failed` then some package downloads my be blocked by your network.
 Try using a VPN, or find out if your router / network can allow the traffic. 
+
+### Failure when printing a report
+We have some issues when printing from the desktop version of Threat Dragon for Linux.
+This results in an error reported on the console: `Crashing due to FD ownership violation`, and is due to known bug in
+[Electron](https://github.com/electron/electron/issues/31151).
+The workaround is to use run the web app version of Threat Dragon, `pnpm start`, and use a browser to access the application.
 
 ### Why do the earlier releases come from Mike Goodwin's repo, not the OWASP repo?
 For more than 4 years Mike hosted Threat Dragon on his github area, and in mid-2020 he felt that the time was right for it to migrate to the OWASP organisation github space. This was done through June and July 2020 and with version 1.3 (released September 2020) the migration is complete. The demo threat model is still sourced from Mike's github area, which gives continuity to the origins of Threat Dragon.
