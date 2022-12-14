@@ -21,7 +21,7 @@ Try using a VPN, or find out if your router / network can allow the traffic.
 We have some issues when printing from the desktop version of Threat Dragon for Linux.
 This results in an error reported on the console: `Crashing due to FD ownership violation`, and is due to known bug in
 [Electron](https://github.com/electron/electron/issues/31151).
-The workaround is to use run the web app version of Threat Dragon, `pnpm start`, and use a browser to access the application.
+The work-around is to use the web app version of Threat Dragon, run command `pnpm start`, and then use a browser to access the application.
 
 ### Why do the earlier releases come from Mike Goodwin's repo, not the OWASP repo?
 For more than 4 years Mike hosted Threat Dragon on his github area, and in mid-2020 he felt that the time was right for it to migrate to the OWASP organisation github space. This was done through June and July 2020 and with version 1.3 (released September 2020) the migration is complete. The demo threat model is still sourced from Mike's github area, which gives continuity to the origins of Threat Dragon.
