@@ -112,6 +112,7 @@ MacOS | Chrome | Google Chrome 80.0 for macOS 10.15
 ### Hold on...isn't this the same as Mozilla's [SeaSponge](https://github.com/mozilla/seasponge/blob/master/README.md)?
 
 As Mike Goodwin was working on prototyping Threat Dragon, mostly as a way of getting himself properly up to speed with javascript,
-he found out about SeaSponge via the OWASP leaders mailing list. SeaSponge has a lot in common with this project
+he found out about [Mozilla SeaSponge](http://mozilla.github.io/seasponge/#/)
+via the OWASP leaders mailing list. SeaSponge has a lot in common with this project
 and Mike based his implementation of the threat model file download feature on theirs. Maybe they could be merged in
 the future? Who knows?
