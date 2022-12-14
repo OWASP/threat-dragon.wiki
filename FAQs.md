@@ -2,7 +2,7 @@
 
 * [Failures when installing from source code](FAQs#failures-when-installing-from-source-code)
 * [Failure when printing a report](FAQs#failure-when-printing-a-report)
-* [Why do I get 'OWASP-Threat-Dragon-Setup isn't commonly downloaded' warnings after downloading on Windows?]
+* [Why do I get 'OWASP-Threat-Dragon-Setup isn't commonly downloaded' warnings after downloading on Windows?](https://github.com/OWASP/threat-dragon/wiki/FAQs#why-do-i-get-owasp-threat-dragon-setup-isnt-commonly-downloaded-warnings-after-downloading-on-windows)
 * [Why do I get 'Apple cannot check it for malicious software' errors after installing on MacOS?](FAQs#why-do-i-get-developer-can-not-be-verified-errors-after-installing-on-macos)
 * [Why do I get 'developer can not be verified' errors after installing on MacOS?](FAQs#why-do-i-get-developer-can-not-be-verified-errors-after-installing-on-macos)
 * [Why do I get 'Permissions failure opening Mac desktop app' when installing from the zip file?](FAQs#why-do-i-get-permissions-failure-opening-mac-desktop-app-when-installing-from-the-zip-file)
@@ -33,6 +33,9 @@ This results in an error reported on the console: `Crashing due to FD ownership 
 The work-around is to use the web app version of Threat Dragon, run command `pnpm start`, and then use a browser to access the application.
 
 ### Why do I get 'OWASP-Threat-Dragon-Setup isn't commonly downloaded' warnings after downloading on Windows?
+This is due to the way we sign the Windows images, choosing it to be verified by the community rather than going through a process with Microsoft. Eventually there will be enough downloads for it to become fully trusted ... until then we have to put up with this irritation on first install.
+
+Click on the 'show more' and agree to keep the file. You will have to agree again 'Keep anyway' before Windows accepts that you really want to keep the file. You can then double click on the download to install Threat Dragon.
 
 ### Why do I get 'Apple cannot check it for malicious software' errors after installing on MacOS?
 From version 1.4.0 onwards the MacOS images are code signed, but they are not notarised.
