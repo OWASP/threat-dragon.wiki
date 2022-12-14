@@ -11,6 +11,14 @@
 * [Why do the earlier releases come from Mike Goodwin's repo, not the OWASP repo?](FAQs#why-do-the-earlier-releases-come-from-mike-goodwins-repo-not-the-owasp-repo)
 * [Hold on...isn't this the same as Mozilla's SeaSponge](FAQs#hold-onisnt-this-the-same-as-mozillas-seasponge)
 
+### When is Threat Dragon's birthday? And does Threat Dragon have a theme tune?
+[Mike Goodwin](mailto:mike.goodwin@owasp.org) is the originator, founder and leader of OWASP Threat Dragon.
+The [first commit](https://github.com/mike-goodwin/owasp-threat-dragon/commit/942bdff78191ef0eae40f7610b8397739749d8b8)
+to the original threat dragon repository was made on 9th October 2015, so that is Threat Dragon's birthday.
+Cupcake has a birthday as well: DЯΣΛMƧVΣЯƧΣ uploaded the original artwork on 7th May 2012.
+
+At the moment there is no Threat Dragon song ... but if you can compose one we would be most grateful.
+
 ### Failures when installing from source code
 The Threat Dragon source code can be downloaded from github, and installed using `pnpm install`.
 If you are running off main branch then it really should install cleanly,
