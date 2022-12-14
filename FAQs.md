@@ -15,7 +15,7 @@
 [Mike Goodwin](mailto:mike.goodwin@owasp.org) is the originator, founder and leader of OWASP Threat Dragon.
 The [first commit](https://github.com/mike-goodwin/owasp-threat-dragon/commit/942bdff78191ef0eae40f7610b8397739749d8b8)
 to the original threat dragon repository was made on 9th October 2015, so that is Threat Dragon's birthday.
-Cupcake has a birthday as well: DЯΣΛMƧVΣЯƧΣ uploaded the original artwork on 7th May 2012.
+Cupcake has a birthday as well: [DЯΣΛMƧVΣЯƧΣ](https://linktr.ee/dreamsverse) uploaded the original artwork on 7th May 2012.
 
 At the moment there is no Threat Dragon song ... but if you can compose one we would be most grateful.
 
