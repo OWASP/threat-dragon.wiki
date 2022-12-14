@@ -2,13 +2,13 @@
 
 * [Failures when installing from source code](FAQs#failures-when-installing-from-source-code)
 * [Failure when printing a report](FAQs#failure-when-printing-a-report)
-* [Why do the earlier releases come from Mike Goodwin's repo, not the OWASP repo?](FAQs#why-do-the-earlier-releases-come-from-mike-goodwins-repo-not-the-owasp-repo)
 * [Why do I get 'Apple cannot check it for malicious software' errors after installing on MacOS?](FAQs#why-do-i-get-developer-can-not-be-verified-errors-after-installing-on-macos)
 * [Why do I get 'developer can not be verified' errors after installing on MacOS?](FAQs#why-do-i-get-developer-can-not-be-verified-errors-after-installing-on-macos)
 * [Why do I get 'Permissions failure opening Mac desktop app' when installing from the zip file?](FAQs#why-do-i-get-permissions-failure-opening-mac-desktop-app-when-installing-from-the-zip-file)
 * [Can I run Threat Dragon from a command line?](FAQs#can-i-run-threat-dragon-desktop-from-a-command-line)
 * [Is there a command line interface for Threat Dragon?](FAQs#is-there-a-command-line-interface-for-threat-dragon-desktop)
 * [What browsers can be used for Threat Dragon](FAQs#what-browsers-can-be-used-for-threat-dragon)
+* [Why do the earlier releases come from Mike Goodwin's repo, not the OWASP repo?](FAQs#why-do-the-earlier-releases-come-from-mike-goodwins-repo-not-the-owasp-repo)
 * [Hold on...isn't this the same as Mozilla's SeaSponge](FAQs#hold-onisnt-this-the-same-as-mozillas-seasponge)
 
 ### Failures when installing from source code
@@ -23,9 +23,6 @@ This results in an error reported on the console: `Crashing due to FD ownership 
 [Electron](https://github.com/electron/electron/issues/31151).
 The work-around is to use the web app version of Threat Dragon, run command `pnpm start`, and then use a browser to access the application.
 
-### Why do the earlier releases come from Mike Goodwin's repo, not the OWASP repo?
-For more than 4 years Mike hosted Threat Dragon on his github area, and in mid-2020 he felt that the time was right for it to migrate to the OWASP organisation github space. This was done through June and July 2020 and with version 1.3 (released September 2020) the migration is complete. The demo threat model is still sourced from Mike's github area, which gives continuity to the origins of Threat Dragon.
-
 ### Why do I get 'Apple cannot check it for malicious software' errors after installing on MacOS?
 From version 1.4.0 onwards the MacOS images are code signed, but they are not notarised.
 We are working on this but until that happens you will probably get a pop-up dialog box declaring
@@ -34,9 +31,9 @@ _'“OWASP-Threat-Dragon” can’t be opened because Apple cannot check it for 
 To resolve this (and you only need to do this once):
 
 1. On the error pop-up dialog box click on 'Show in Finder'
-1. From Finder, right click on 'OWASP-Threat-Dragon' and select 'Open'
-1. A pop-up dialog will display, select 'Open' and Threat  Dragon will run
-1. this needs to be done just once, on the first run, and then MacOS remembers the decision
+2. From Finder, right click on 'OWASP-Threat-Dragon' and select 'Open'
+3. A pop-up dialog will display, select 'Open' and Threat  Dragon will run
+4. this needs to be done just once, on the first run, and then MacOS remembers the decision
 
 ### Why do I get 'developer can not be verified' errors after installing on MacOS?
 Before release 1.4.0 the Threat Dragon .dmg files were not code signed, so when running
@@ -47,11 +44,11 @@ or _'“OWASP ZAP” cannot be opened because the developer cannot be verified, 
 To resolve this:
 
 1. close the error message popup
-1. from the MacOS 'Apple', top left of display, go to "System Preferences" > "Security & Privacy"
-1. at the bottom of the dialog, see message saying that "OWASP-Threat-Dragon" was blocked. Next to it, click "Open anyway"
-1. the initial error message will pop up again, but this time have the option to click "Open" to run Threat Dragon despite the warning
-1. click 'Open' and Threat Dragon now runs OK
-1. this only has to be done once, after this Threat Dragon can be run as normal
+2. from the MacOS 'Apple', top left of display, go to "System Preferences" > "Security & Privacy"
+3. at the bottom of the dialog, see message saying that "OWASP-Threat-Dragon" was blocked. Next to it, click "Open anyway"
+4. the initial error message will pop up again, but this time have the option to click "Open" to run Threat Dragon despite the warning
+5. click 'Open' and Threat Dragon now runs OK
+6. this only has to be done once, after this Threat Dragon can be run as normal
 
 Threat Dragon is now saved as an exception to your security settings, and you can run it in the future by double-clicking it just as you can any registered app.
 
@@ -95,7 +92,6 @@ or using AppImage (using version 1.3.1 for example):
 Note that the path to the JSON file needs to be resolvable, so use the full path or the './' if the file is in the working directory.
 
 ### What browsers can be used for Threat Dragon?
-
 Threat Dragon has been tested on these browsers, and for sure it will work on more than these:
 
 Platform | Browser | Tested
@@ -109,8 +105,10 @@ MacOS | Firefox | Firefox 73.0.1 for macOS version 10.15
 MacOS | Safari | Safari 13.0.2 for macOS 10.15
 MacOS | Chrome | Google Chrome 80.0 for macOS 10.15
 
-### Hold on...isn't this the same as Mozilla's [SeaSponge](https://github.com/mozilla/seasponge/blob/master/README.md)?
+### Why do the earlier releases come from Mike Goodwin's repo, not the OWASP repo?
+For more than 4 years Mike hosted Threat Dragon on his github area, and in mid-2020 he felt that the time was right for it to migrate to the OWASP organisation github space. This was done through June and July 2020 and with version 1.3 (released September 2020) the migration is complete. The demo threat model is still sourced from Mike's github area, which gives continuity to the origins of Threat Dragon.
 
+### Hold on...isn't this the same as Mozilla's [SeaSponge](https://github.com/mozilla/seasponge/blob/master/README.md)?
 As Mike Goodwin was working on prototyping Threat Dragon, mostly as a way of getting himself properly up to speed with javascript,
 he found out about [Mozilla SeaSponge](http://mozilla.github.io/seasponge/#/)
 via the OWASP leaders mailing list. SeaSponge has a lot in common with this project
