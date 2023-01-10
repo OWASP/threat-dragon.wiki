@@ -1,7 +1,8 @@
 ## Threat dragon FAQs
 
-* [Failures when installing from source code](FAQs#failures-when-installing-from-source-code)
-* [Failure when printing a report](FAQs#failure-when-printing-a-report)
+* [When is Threat Dragon's birthday? And does Threat Dragon have a theme tune?](FAQs#when-is-threat-dragons-birthday-and-does-threat-dragon-have-a-theme-tune)
+* [I get failures when installing from source code](FAQs#i-get-failures-when-installing-from-source-code)
+* [I get a failure when printing a report](FAQs#i-get-a-failure-when-printing-a-report)
 * [Why do I get 'OWASP-Threat-Dragon-Setup isn't commonly downloaded' warnings after downloading on Windows?](https://github.com/OWASP/threat-dragon/wiki/FAQs#why-do-i-get-owasp-threat-dragon-setup-isnt-commonly-downloaded-warnings-after-downloading-on-windows)
 * [Why do I get 'Apple cannot check it for malicious software' errors after installing on MacOS?](FAQs#why-do-i-get-developer-can-not-be-verified-errors-after-installing-on-macos)
 * [Why do I get 'developer can not be verified' errors after installing on MacOS?](FAQs#why-do-i-get-developer-can-not-be-verified-errors-after-installing-on-macos)
@@ -20,13 +21,13 @@ Cupcake has a birthday as well: [DЯΣΛMƧVΣЯƧΣ](https://linktr.ee/dreamsve
 
 At the moment there is no Threat Dragon song ... but if you can compose one we would be most grateful.
 
-### Failures when installing from source code
+### I get failures when installing from source code
 The Threat Dragon source code can be downloaded from github, and installed using `pnpm install`.
 If you are running off main branch then it really should install cleanly,
 so if you get errors along the lines of `Running postinstall script failed` then some package downloads my be blocked by your network.
 Try using a VPN, or find out if your router / network can allow the traffic. 
 
-### Failure when printing a report
+### I get a failure when printing a report
 We have some issues when printing from the desktop version of Threat Dragon for Linux.
 This results in an error reported on the console: `Crashing due to FD ownership violation`, and is due to known bug in
 [Electron](https://github.com/electron/electron/issues/31151).
