@@ -54,7 +54,7 @@ To resolve this (and you only need to do this once):
 Before release 1.4.0 the Threat Dragon .dmg files were not code signed, so when running
 for the first time an error message will probably be shown in a pop-up window.
 This is along the lines of _'OWASP Threat Dragon cannot be opened because the developer cannot be verified'_
-or _'“OWASP ZAP” cannot be opened because the developer cannot be verified, macOS cannot verify that this app is free from malware'_.
+or _'“OWASP Threat Dragon” cannot be opened because the developer cannot be verified, macOS cannot verify that this app is free from malware'_.
 
 To resolve this:
 
