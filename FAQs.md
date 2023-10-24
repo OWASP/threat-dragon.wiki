@@ -1,10 +1,10 @@
 ## Threat dragon FAQs
 
-* [Where are the arrows that allow me to create dataflows?](#where-are-the-arrows-that-allow-me-to-create-dataflows)
+* [Where are the arrows that allow me to create dataflows?](FAQs#where-are-the-arrows-that-allow-me-to-create-dataflows)
 * [When is Threat Dragon's birthday? And does Threat Dragon have a theme tune?](FAQs#when-is-threat-dragons-birthday-and-does-threat-dragon-have-a-theme-tune)
 * [I get failures when installing from source code](FAQs#i-get-failures-when-installing-from-source-code)
 * [I get a failure when printing a report](FAQs#i-get-a-failure-when-printing-a-report)
-* [Why do I get 'OWASP-Threat-Dragon-Setup isn't commonly downloaded' warnings after downloading on Windows?](https://github.com/OWASP/threat-dragon/wiki/FAQs#why-do-i-get-owasp-threat-dragon-setup-isnt-commonly-downloaded-warnings-after-downloading-on-windows)
+* [Why do I get 'OWASP-Threat-Dragon-Setup isn't commonly downloaded' warnings after downloading on Windows?](FAQs#why-do-i-get-owasp-threat-dragon-setup-isnt-commonly-downloaded-warnings-after-downloading-on-windows)
 * [Why do I get 'Apple cannot check it for malicious software' errors after installing on MacOS?](FAQs#why-do-i-get-developer-can-not-be-verified-errors-after-installing-on-macos)
 * [Why do I get 'developer can not be verified' errors after installing on MacOS?](FAQs#why-do-i-get-developer-can-not-be-verified-errors-after-installing-on-macos)
 * [Why do I get 'Permissions failure opening Mac desktop app' when installing from the zip file?](FAQs#why-do-i-get-permissions-failure-opening-mac-desktop-app-when-installing-from-the-zip-file)
