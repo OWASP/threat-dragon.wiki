@@ -15,10 +15,11 @@
 * [Hold on...isn't this the same as Mozilla's SeaSponge](FAQs#hold-onisnt-this-the-same-as-mozillas-seasponge)
 
 ### Where are the arrows that allow me to create dataflows?
-If you view youtube videos on TD but they all have arrows in the diagram objects that can click and auto-create relationships between objects. 
-We moved to Threat Dragon version 2.x which has a different way of adding the data flows,
+If you view youtube videos on TD you will see that all the diagram objects have arrows in the corener;
+clicking on these creates relationships / data flows between the diagram objects. 
+We have now moved to Threat Dragon version 2.x which has a different way of adding the data flows,
 so now if you double click on the diagram component then it will start a data flow for you,
-or you can drag one across from the stencil pane on the left hand side
+or you can drag one across from the stencil pane on the left hand side.
 
 ### When is Threat Dragon's birthday? And does Threat Dragon have a theme tune?
 [Mike Goodwin](mailto:mike.goodwin@owasp.org) is the originator, founder and leader of OWASP Threat Dragon.
