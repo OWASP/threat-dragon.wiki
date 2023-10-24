@@ -1,5 +1,6 @@
 ## Threat dragon FAQs
 
+* [Where are the arrows that allow me to create dataflows?](#where-are-the-arrows-that-allow-me-to-create-dataflows)
 * [When is Threat Dragon's birthday? And does Threat Dragon have a theme tune?](FAQs#when-is-threat-dragons-birthday-and-does-threat-dragon-have-a-theme-tune)
 * [I get failures when installing from source code](FAQs#i-get-failures-when-installing-from-source-code)
 * [I get a failure when printing a report](FAQs#i-get-a-failure-when-printing-a-report)
@@ -12,6 +13,12 @@
 * [What browsers can be used for Threat Dragon](FAQs#what-browsers-can-be-used-for-threat-dragon)
 * [Why do the earlier releases come from Mike Goodwin's repo, not the OWASP repo?](FAQs#why-do-the-earlier-releases-come-from-mike-goodwins-repo-not-the-owasp-repo)
 * [Hold on...isn't this the same as Mozilla's SeaSponge](FAQs#hold-onisnt-this-the-same-as-mozillas-seasponge)
+
+### Where are the arrows that allow me to create dataflows?
+If you view youtube videos on TD but they all have arrows in the diagram objects that can click and auto-create relationships between objects. 
+We moved to Threat Dragon version 2.x which has a different way of adding the data flows,
+so now if you double click on the diagram component then it will start a data flow for you,
+or you can drag one across from the stencil pane on the left hand side
 
 ### When is Threat Dragon's birthday? And does Threat Dragon have a theme tune?
 [Mike Goodwin](mailto:mike.goodwin@owasp.org) is the originator, founder and leader of OWASP Threat Dragon.
