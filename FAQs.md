@@ -96,7 +96,8 @@ AppImage does not need installation, so after downloading version 1.3.1 for exam
 `./OWASP-Threat-Dragon-1.3.1.AppImage`
 
 ### Is there a command line interface for Threat Dragon Desktop?
-With the desktop version of Threat Dragon installed there is a command line interface which can be used if the executable is in the environment path. For example run this command to get help :
+With the desktop versions 1.6.x of Threat Dragon installed there is a command line interface which can be used
+if the executable is in the environment path. For example run this command to get help :
 
 `OWASP-Threat-Dragon --help`
 
@@ -114,6 +115,8 @@ or using AppImage (using version 1.3.1 for example):
 
 Note that the path to the JSON file needs to be resolvable, so use the full path or the './' if the file is in the working directory.
 
+Versions 2.x of Threat Dragon do not (yet) have a command line interface, but this is due to be added sometime in 2024.
+
 ### What browsers can be used for Threat Dragon?
 Threat Dragon has been tested on these browsers, and for sure it will work on more than these:
 
@@ -129,7 +132,7 @@ MacOS | Safari | Safari 13.0.2 for macOS 10.15
 MacOS | Chrome | Google Chrome 80.0 for macOS 10.15
 
 ### Why do the earlier releases come from Mike Goodwin's repo, not the OWASP repo?
-For more than 4 years Mike hosted Threat Dragon on his github area, and in mid-2020 he felt that the time was right for it to migrate to the OWASP organisation github space. This was done through June and July 2020 and with version 1.3 (released September 2020) the migration is complete. The demo threat model is still sourced from Mike's github area, which gives continuity to the origins of Threat Dragon.
+For more than 4 years Mike hosted Threat Dragon on his github area, and in mid-2020 he felt that the time was right for it to migrate to the OWASP organisation github space. This was done through June and July 2020 and with version 1.3 (released September 2020) the migration was completed.
 
 ### Hold on...isn't this the same as Mozilla's [SeaSponge](https://github.com/mozilla/seasponge/blob/master/README.md)?
 As Mike Goodwin was working on prototyping Threat Dragon, mostly as a way of getting himself properly up to speed with javascript,
