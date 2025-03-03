@@ -118,7 +118,8 @@ Note that the path to the JSON file needs to be resolvable, so use the full path
 Versions 2.x of Threat Dragon do not (yet) have a command line interface, but this is due to be added sometime in 2024.
 
 ### What browsers can be used for Threat Dragon?
-Threat Dragon has been tested on these browsers, and for sure it will work on more than these:
+Threat Dragon is tested daily by [BrowserStack](https://www.browserstack.com/) for a range of browsers and versions.
+Iinitially it was tested on these browsers, and it works on just about any graphical http client:
 
 Platform | Browser | Tested
 -------- | ------- | ------
@@ -135,8 +136,8 @@ MacOS | Chrome | Google Chrome 80.0 for macOS 10.15
 For more than 4 years Mike hosted Threat Dragon on his github area, and in mid-2020 he felt that the time was right for it to migrate to the OWASP organisation github space. This was done through June and July 2020 and with version 1.3 (released September 2020) the migration was completed.
 
 ### Hold on...isn't this the same as Mozilla's [SeaSponge](https://github.com/mozilla/seasponge/blob/master/README.md)?
-As Mike Goodwin was working on prototyping Threat Dragon, mostly as a way of getting himself properly up to speed with javascript,
+While Mike Goodwin was working on prototyping Threat Dragon, mostly as a way of getting himself properly up to speed with javascript,
 he found out about [Mozilla SeaSponge](http://mozilla.github.io/seasponge/#/)
 via the OWASP leaders mailing list. SeaSponge has a lot in common with this project
-and Mike based his implementation of the threat model file download feature on theirs. Maybe they could be merged in
-the future? Who knows?
+and Mike based his implementation of the threat model file download feature on theirs.
+For a while there was discussion that they could be merged but SeaSponge has not been maintained since 2014.
