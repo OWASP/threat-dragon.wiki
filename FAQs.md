@@ -30,7 +30,7 @@ Cupcake has a birthday as well: [DЯΣΛMƧVΣЯƧΣ](https://linktr.ee/dreamsve
 At the moment there is no Threat Dragon song ... but if you can compose one we would be most grateful.
 
 ### I get failures when installing from source code
-The Threat Dragon source code can be downloaded from github, and installed using `pnpm install`.
+The Threat Dragon source code can be downloaded from github, and installed using `npm install`.
 If you are running off main branch then it really should install cleanly,
 so if you get errors along the lines of `Running postinstall script failed` then some package downloads my be blocked by your network.
 Try using a VPN, or find out if your router / network can allow the traffic. 
@@ -39,7 +39,7 @@ Try using a VPN, or find out if your router / network can allow the traffic.
 We have some issues when printing from the desktop version of Threat Dragon for Linux.
 This results in an error reported on the console: `Crashing due to FD ownership violation`, and is due to known bug in
 [Electron](https://github.com/electron/electron/issues/31151).
-The work-around is to use the web app version of Threat Dragon, run command `pnpm start`, and then use a browser to access the application.
+The work-around is to use the web app version of Threat Dragon, run command `npm start`, and then use a browser to access the application.
 
 ### Why do I get 'OWASP-Threat-Dragon-Setup isn't commonly downloaded' warnings after downloading on Windows?
 This is due to the way we sign the Windows images, choosing it to be verified by the community rather than going through a process with Microsoft. Eventually there will be enough downloads for it to become fully trusted ... until then we have to put up with this irritation on first install.
