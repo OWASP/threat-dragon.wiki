@@ -18,7 +18,7 @@
 If you view youtube videos on TD you will see that all the diagram objects have arrows in the corner;
 clicking on these creates relationships / data flows between the diagram objects. 
 We have now moved to Threat Dragon version 2.x which has a different way of adding the data flows,
-so now if you double click on the diagram component then it will start a data flow for you,
+so now if you click on a port on the diagram component then it will start a data flow for you,
 or you can drag one across from the stencil pane on the left hand side.
 
 ### When is Threat Dragon's birthday? And does Threat Dragon have a theme tune?
