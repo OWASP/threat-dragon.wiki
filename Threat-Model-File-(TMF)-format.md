@@ -7,3 +7,7 @@ It would be good to define a schema that is flexible enough to easily convert fr
 - [OWASP pytm][pytm] pythonic threat modeling
 - [Threagile][threagile]
 - [Open Threat Model][otm] (OTM)
+
+[otm]: https://github.com/iriusrisk/OpenThreatModel
+[pytm]: https://owasp.org/www-project-pytm/
+[threagile]: https://threagile.io
