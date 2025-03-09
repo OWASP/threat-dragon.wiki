@@ -42,10 +42,6 @@ Then to run it:
 
 `npm run start`
 
-There is a limited command line interface, with help:
+or run the desktop version:
 
-`npm run help`
-
-For example to export a given threat model file to pdf :
-
-`npm run pdf ./threat-model.json`
+`npm run start:desktop`
