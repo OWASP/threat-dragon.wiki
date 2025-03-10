@@ -48,7 +48,7 @@ The use of DFD3 by TMF requires a 1:1 mapping of the elements in existing tools 
 | Trust curve | Custom.         | end points, vertices     | can be rendered as a closed box   |
 | Text        | Custom          | position                 | rendering optional in other tools |
 
-### OWASP Threat Dragon elements
+### OWASP pytm elements
 
 | Element        | TMF Mapping     | Required Attributes      | Comments                          |
 |----------------|-----------------|--------------------------|-----------------------------------|
@@ -58,7 +58,7 @@ The use of DFD3 by TMF requires a 1:1 mapping of the elements in existing tools 
 | Datastore      | Data store      | position, size           |                                   |
 | Actor          | External entity | position, size           |                                   |
 | Process        | Process         | position, size           |                                   |
-| SetOfProcesses | Process         | position, size, multiple |                                   |
+| SetOfProcesses | Process         | position, size, system   |                                   |
 | Boundary       | Trust boundary  | position, size           |                                   |
 | Lambda         | Custom          | position, size, lambda   | render as process in other tools  |
 
