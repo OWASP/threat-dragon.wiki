@@ -8,11 +8,6 @@ It would be good to define a schema that is flexible enough to easily convert fr
 - [Threagile][threagile] Agile threat modeling toolkit
 - [Open Threat Model][otm] (OTM)
 
-[otm]: https://github.com/iriusrisk/OpenThreatModel
-[pytm]: https://owasp.org/www-project-pytm/
-[td]: https://github.com/OWASP/threat-dragon/
-[threagile]: https://threagile.io
-
 ## Elements of a threat model
 
 Referencing [DFD3][dfd3], the elements of a threat model can be categorized :
@@ -27,4 +22,12 @@ Complex processes are regarded as an attribute of a process.
 
 ## Mapping elements
 
+----
+
+TMF: _compatibility between threat models_
+
 [dfd3]: https://github.com/adamshostack/DFD3
+[otm]: https://github.com/iriusrisk/OpenThreatModel
+[pytm]: https://owasp.org/www-project-pytm/
+[td]: https://github.com/OWASP/threat-dragon/
+[threagile]: https://threagile.io
