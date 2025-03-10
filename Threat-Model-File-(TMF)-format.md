@@ -31,9 +31,9 @@ The use of DFD3 for TMF requires a 1:1 mapping of the elements in existing tools
 
 | Element     | DFD3 Mapping    | Required Attributes | Comments             |
 |-------------|-----------------|---------------------|----------------------|
-| Actor       | External entity |                     |                      |
 | Process     | Process         |                     |                      |
 | Store       | Data store      |                     |                      |
+| Actor       | External entity |                     |                      |
 | Data flow   | Data flow       |                     |                      |
 | Trust box   | Trust boundary  |                     |                      |
 | Trust curve | Trust boundary  |                     |                      |
@@ -41,7 +41,7 @@ The use of DFD3 for TMF requires a 1:1 mapping of the elements in existing tools
 
 ----
 
-TMF: _compatibility between threat models_
+TMF: _common threat model file format_
 
 [dfd3]: https://github.com/adamshostack/DFD3
 [otm]: https://github.com/iriusrisk/OpenThreatModel
