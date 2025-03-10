@@ -13,6 +13,6 @@ It would be good to define a schema that is flexible enough to easily convert fr
 [td]: https://github.com/OWASP/threat-dragon/
 [threagile]: https://threagile.io
 
-## Constituent parts
+## Elements of a threat model
 
 ### 
