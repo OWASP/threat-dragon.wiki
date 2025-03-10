@@ -34,19 +34,19 @@ Based on pytm and Threagile the categories of the threat information are:
 
 ## Mapping elements
 
-The use of DFD3 for TMF requires a 1:1 mapping of the elements in existing tools to the TMF elements.
+The use of DFD3 by TMF requires a 1:1 mapping of the elements in existing tools to the TMF elements.
 
-### OWASP Threat Dragon
+### OWASP Threat Dragon elements
 
-| Element     | TMF Mapping     | Required Attributes | Comments                          |
-|-------------|-----------------|---------------------|-----------------------------------|
-| Process     | Process         |                     |                                   |
-| Store       | Data store      |                     |                                   |
-| Actor       | External entity |                     |                                   |
-| Data flow   | Data flow       |                     |                                   |
-| Trust box   | Trust boundary  |                     |                                   |
-| Trust curve | Trust boundary  |                     |                                   |
-| Text        | Custom          | custom.text         | rendering optional in other tools |
+| Element     | TMF Mapping     | Required Attributes      | Comments                          |
+|-------------|-----------------|--------------------------|-----------------------------------|
+| Process     | Process         | position, size           |                                   |
+| Store       | Data store      | position, size           |                                   |
+| Actor       | External entity | position, size           |                                   |
+| Data flow   | Data flow       | source, target, vertices |                                   |
+| Trust box   | Trust boundary  | position, size           |                                   |
+| Trust curve | Trust boundary  | end points, vertices     | can be rendered as a closed box   |
+| Text        | Custom          | position                 | rendering optional in other tools |
 
 ## Mapping findings
 
