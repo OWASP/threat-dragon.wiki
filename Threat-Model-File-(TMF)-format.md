@@ -45,8 +45,22 @@ The use of DFD3 by TMF requires a 1:1 mapping of the elements in existing tools 
 | Actor       | External entity | position, size           |                                   |
 | Data flow   | Data flow       | source, target, vertices |                                   |
 | Trust box   | Trust boundary  | position, size           |                                   |
-| Trust curve | Trust boundary  | end points, vertices     | can be rendered as a closed box   |
+| Trust curve | Custom.         | end points, vertices     | can be rendered as a closed box   |
 | Text        | Custom          | position                 | rendering optional in other tools |
+
+### OWASP Threat Dragon elements
+
+| Element        | TMF Mapping     | Required Attributes      | Comments                          |
+|----------------|-----------------|--------------------------|-----------------------------------|
+| Server         | Custom          | position, size, server   | render as process in other tools  |
+| ExternalEntity | External entity | position, size           |                                   |
+| Dataflow       | Data flow       | source, target, vertices |                                   |
+| Datastore      | Data store      | position, size           |                                   |
+| Actor          | External entity | position, size           |                                   |
+| Process        | Process         | position, size           |                                   |
+| SetOfProcesses | Process         | position, size, multiple |                                   |
+| Boundary,
+| Lambda         | Custom          | position, size, lambda   | render as process in other tools  |
 
 ## Mapping findings
 
@@ -58,6 +72,9 @@ These can be vulnerabilities, threats, remediations, questions, and more
 | Finding     | TMF Mapping     | Required Attributes | Comments             |
 |-------------|-----------------|---------------------|----------------------|
 | Threat      | Finding         |                     |                      |
+|             | Threat          |                     |                      |
+|             | TM              |                     |                      |
+|             | Data            |                     |                      |
 
 ## Mapping metadata
 
