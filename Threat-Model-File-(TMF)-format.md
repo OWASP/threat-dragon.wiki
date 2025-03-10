@@ -59,7 +59,7 @@ The use of DFD3 by TMF requires a 1:1 mapping of the elements in existing tools 
 | Actor          | External entity | position, size           |                                   |
 | Process        | Process         | position, size           |                                   |
 | SetOfProcesses | Process         | position, size, multiple |                                   |
-| Boundary,
+| Boundary       | Trust boundary  | position, size           |                                   |
 | Lambda         | Custom          | position, size, lambda   | render as process in other tools  |
 
 ## Mapping findings
