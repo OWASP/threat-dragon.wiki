@@ -15,4 +15,16 @@ It would be good to define a schema that is flexible enough to easily convert fr
 
 ## Elements of a threat model
 
-### 
+Referencing DFD3, the elements of a threat model can be categorized :
+
+- An external entity, a person or running code outside the control of the system being modeled
+- A process within the control of the system being modeled
+- A data store, with data at rest
+- A data flow of data in transit
+- A trust boundary demarking areas that are trusted more or less
+
+Complex processes are regarded as an attribute of a process.
+
+## Mapping elements
+
+[dfd3]: https://github.com/adamshostack/DFD3
