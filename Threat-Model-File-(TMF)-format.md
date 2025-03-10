@@ -1,5 +1,3 @@
-## Threat Model File format
-
 The Threat Model File (TMF) format is intended to define how to store threat models so that they can be used by many threat modeling tools.
 
 The file format used in Threat Dragon versions 1.x and 2.x are incompatible with other open source Threat Modeling files such as pytm, Threagile and Open Threat Model.
