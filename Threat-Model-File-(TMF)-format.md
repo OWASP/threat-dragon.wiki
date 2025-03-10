@@ -29,6 +29,15 @@ The use of DFD3 for TMF requires a 1:1 mapping of the elements in existing tools
 
 ### OWASP Threat Dragon
 
+| Element     | DFD3 Mapping    | Required Attributes | Comments             |
+|-------------|-----------------|---------------------|----------------------|
+| Actor       | External entity |                     |                      |
+| Process     | Process         |                     |                      |
+| Store       | Data store      |                     |                      |
+| Data flow   | Data flow       |                     |                      |
+| Trust box   | Trust boundary  |                     |                      |
+| Trust curve | Trust boundary  |                     |                      |
+| Text        | NONE            |                     | Extension to DFD3?   |
 
 ----
 
