@@ -15,7 +15,7 @@ It would be good to define a schema that is flexible enough to easily convert fr
 
 ## Elements of a threat model
 
-Referencing DFD3, the elements of a threat model can be categorized :
+Referencing [DFD3][dfd3], the elements of a threat model can be categorized :
 
 - An external entity, a person or running code outside the control of the system being modeled
 - A process within the control of the system being modeled
