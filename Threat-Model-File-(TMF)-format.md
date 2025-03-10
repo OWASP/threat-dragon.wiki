@@ -20,7 +20,15 @@ Referencing [DFD3][dfd3], the elements of a threat model can be categorized :
 
 Complex processes are regarded as an attribute of a process.
 
+Text based tools such as pytm (python) and Threagile (yaml) will export the model as a Data Flow Diagram (DFD),
+so the use of DFD3 to define the fundamental elements of a threat model is valid.
+
 ## Mapping elements
+
+The use of DFD3 for TMF requires a 1:1 mapping of the elements in existing tools to the TMF elements.
+
+### OWASP Threat Dragon
+
 
 ----
 
