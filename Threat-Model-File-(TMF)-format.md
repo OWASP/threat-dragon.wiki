@@ -23,13 +23,22 @@ Complex processes are regarded as an attribute of a process.
 Text based tools such as pytm (python) and Threagile (yaml) will export the model as a Data Flow Diagram (DFD),
 so the use of DFD3 to define the fundamental elements of a threat model is valid.
 
+## Findings of a threat model
+
+A model consisting of elements can be analyzed to create threat information.
+Based on pytm and Threagile the categories of the threat information are:
+
+- Questions
+- Assumptions
+- Risks
+
 ## Mapping elements
 
 The use of DFD3 for TMF requires a 1:1 mapping of the elements in existing tools to the TMF elements.
 
 ### OWASP Threat Dragon
 
-| Element     | DFD3 Mapping    | Required Attributes | Comments             |
+| Element     | TMF Mapping     | Required Attributes | Comments             |
 |-------------|-----------------|---------------------|----------------------|
 | Process     | Process         |                     |                      |
 | Store       | Data store      |                     |                      |
@@ -37,7 +46,28 @@ The use of DFD3 for TMF requires a 1:1 mapping of the elements in existing tools
 | Data flow   | Data flow       |                     |                      |
 | Trust box   | Trust boundary  |                     |                      |
 | Trust curve | Trust boundary  |                     |                      |
-| Text        | NONE            |                     | Extension to DFD3?   |
+| Text        | NONE            |                     | Extension from DFD3? |
+
+## Mapping findings
+
+The outcomes/findings from the threat model need to be mapped to a common format.
+These can be vulnerabilities, threats, remediations, questions, and more
+
+### OWASP Threat Dragon
+
+| Finding     | TMF Mapping     | Required Attributes | Comments             |
+|-------------|-----------------|---------------------|----------------------|
+| Threat      | Finding         |                     |                      |
+
+## Mapping metadata
+
+The metadata is not an essential part of the model but provides for administration.
+
+### OWASP Threat Dragon
+
+| Metadata      | TMF Mapping     | Required Attributes | Comments             |
+|---------------|-----------------|---------------------|----------------------|
+| summary.title | 
 
 ----
 
