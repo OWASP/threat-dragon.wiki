@@ -35,6 +35,7 @@ Based on pytm and Threagile the categories of the threat information are:
 ## Mapping elements
 
 The use of DFD3 by TMF requires a 1:1 mapping of the elements in existing tools to the TMF elements.
+This works both ways - when importing a file into TMF and also when exporting a file from TMF.
 
 ### OWASP Threat Dragon elements
 
