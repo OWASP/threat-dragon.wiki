@@ -63,6 +63,16 @@ This works both ways - when importing a file into TMF and also when exporting a 
 | Boundary       | Trust boundary  | position, size           |                                   |
 | Lambda         | Custom          | position, size, lambda   | render as process in other tools  |
 
+### Open Threat Model (OTM) elements
+
+| Element     | TMF Mapping     | Required Attributes      | Comments                              |
+|-------------|-----------------|--------------------------|---------------------------------------|
+| dataflows   | Data flow       | source, target, vertices |                                       |
+| assets      | Data store      | position, size           |                                       |
+|             | External entity | position, size           | OTM has no external entities / actors |
+| components  | Process         | position, size           |                                       |
+| trustZones  | Trust boundary  | position, size           |                                       |
+
 ## Mapping findings
 
 The outcomes/findings from the threat model need to be mapped to a common format.
@@ -80,12 +90,14 @@ These can be vulnerabilities, threats, remediations, questions, and more
 ## Mapping metadata
 
 The metadata is not an essential part of the model but provides for administration.
+It includes information such as version, title, overview/description, etc
 
 ### OWASP Threat Dragon
 
 | Metadata      | TMF Mapping     | Required Attributes | Comments             |
 |---------------|-----------------|---------------------|----------------------|
-| summary.title | 
+| version       | tmfVersion      |                     |                      |
+| summary       | Project         |                     |                      |
 
 ----
 
