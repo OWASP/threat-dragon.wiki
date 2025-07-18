@@ -39,7 +39,7 @@ Try using a VPN, or find out if your router / network can allow the traffic.
 We have some issues when printing from the desktop version of Threat Dragon for Linux.
 This results in an error reported on the console: `Crashing due to FD ownership violation`, and is due to known bug in
 [Electron](https://github.com/electron/electron/issues/31151).
-The work-around is to use the web app version of Threat Dragon, run command `npm start`, and then use a browser to access the application.
+A work-around is to run the web app version of Threat Dragon (use command `npm start`) and then access the Threat Dragon application via a browser.
 
 ### Why do I get 'OWASP-Threat-Dragon-Setup isn't commonly downloaded' warnings after downloading on Windows?
 This is due to the way we sign the Windows images, choosing it to be verified by the community rather than going through a process with Microsoft. Eventually there will be enough downloads for it to become fully trusted ... until then we have to put up with this irritation on first install.
